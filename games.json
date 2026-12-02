@@ -116,6 +116,35 @@
       "aliveAtEnd": false,
       "wasExecuted": true,
       "diedAtNight": false
+    },
+    {
+      "id": "1df50b6c-3e5e-472d-8e5d-df3edd3ed347",
+      "date": "2026-12-01",
+      "role": "player",
+      "script": {
+        "id": "custom",
+        "name": "Wrong way hearsay"
+      },
+      "playerCount": 13,
+      "travellerCount": 0,
+      "winner": "good",
+      "notes": "",
+      "createdAt": "2026-12-02T06:20:30.841Z",
+      "startingCharacter": {
+        "id": "baron",
+        "name": "Baron",
+        "team": "minion"
+      },
+      "otherCharacters": [],
+      "finalCharacter": {
+        "id": "baron",
+        "name": "Baron",
+        "team": "minion"
+      },
+      "finalAlignment": "evil",
+      "aliveAtEnd": false,
+      "wasExecuted": true,
+      "diedAtNight": false
     }
   ]
 }
