@@ -145,6 +145,35 @@
       "aliveAtEnd": false,
       "wasExecuted": true,
       "diedAtNight": false
+    },
+    {
+      "id": "cf9d6147-69aa-4584-be1b-b340c6fb92b8",
+      "date": "2026-12-01",
+      "role": "player",
+      "script": {
+        "id": "snv",
+        "name": "Sects & Violets"
+      },
+      "playerCount": 13,
+      "travellerCount": 0,
+      "winner": "good",
+      "notes": "",
+      "createdAt": "2026-12-02T06:20:58.137Z",
+      "startingCharacter": {
+        "id": "juggler",
+        "name": "Juggler",
+        "team": "townsfolk"
+      },
+      "otherCharacters": [],
+      "finalCharacter": {
+        "id": "juggler",
+        "name": "Juggler",
+        "team": "townsfolk"
+      },
+      "finalAlignment": "good",
+      "aliveAtEnd": false,
+      "wasExecuted": true,
+      "diedAtNight": false
     }
   ]
 }
