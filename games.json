@@ -203,6 +203,103 @@
       "aliveAtEnd": true,
       "wasExecuted": false,
       "diedAtNight": false
+    },
+    {
+      "id": "b281070c-2efc-42ee-8b59-0e613215faae",
+      "date": "2026-12-08",
+      "role": "storyteller",
+      "script": {
+        "id": "custom",
+        "name": "Quick maths"
+      },
+      "playerCount": 15,
+      "travellerCount": 1,
+      "winner": "good",
+      "notes": "Dreamer info on the demon day 2, riot executed. Marrionette nominated their demon. Accidentally giving good info on Xaan day, although that ultimately benefited evil not good.",
+      "createdAt": "2026-12-09T06:47:01.085Z",
+      "demons": [
+        {
+          "id": "riot",
+          "name": "Riot",
+          "team": "demon"
+        }
+      ],
+      "minions": [
+        {
+          "id": "boffin",
+          "name": "Boffin",
+          "team": "minion"
+        },
+        {
+          "id": "marionette",
+          "name": "Marionette",
+          "team": "minion"
+        },
+        {
+          "id": "xaan",
+          "name": "Xaan",
+          "team": "minion"
+        }
+      ],
+      "townsfolk": [
+        {
+          "id": "philosopher",
+          "name": "Philosopher",
+          "team": "townsfolk"
+        },
+        {
+          "id": "seamstress",
+          "name": "Seamstress",
+          "team": "townsfolk"
+        },
+        {
+          "id": "juggler",
+          "name": "Juggler",
+          "team": "townsfolk"
+        },
+        {
+          "id": "dreamer",
+          "name": "Dreamer",
+          "team": "townsfolk"
+        },
+        {
+          "id": "alsaahir",
+          "name": "Alsaahir",
+          "team": "townsfolk"
+        },
+        {
+          "id": "highpriestess",
+          "name": "High Priestess",
+          "team": "townsfolk"
+        },
+        {
+          "id": "general",
+          "name": "General",
+          "team": "townsfolk"
+        },
+        {
+          "id": "pixie",
+          "name": "Pixie",
+          "team": "townsfolk"
+        },
+        {
+          "id": "noble",
+          "name": "Noble",
+          "team": "townsfolk"
+        },
+        {
+          "id": "nightwatchman",
+          "name": "Nightwatchman",
+          "team": "townsfolk"
+        }
+      ],
+      "outsiders": [
+        {
+          "id": "puzzlemaster",
+          "name": "Puzzlemaster",
+          "team": "outsider"
+        }
+      ]
     }
   ]
 }
