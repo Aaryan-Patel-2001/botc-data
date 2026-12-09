@@ -174,6 +174,35 @@
       "aliveAtEnd": false,
       "wasExecuted": true,
       "diedAtNight": false
+    },
+    {
+      "id": "99cff55a-eec0-488d-a688-894b2d1ee19b",
+      "date": "2026-12-08",
+      "role": "player",
+      "script": {
+        "id": "custom",
+        "name": "The minion menu"
+      },
+      "playerCount": 15,
+      "travellerCount": 0,
+      "winner": "evil",
+      "notes": "",
+      "createdAt": "2026-12-09T01:47:11.173Z",
+      "startingCharacter": {
+        "id": "kazali",
+        "name": "Kazali",
+        "team": "demon"
+      },
+      "otherCharacters": [],
+      "finalCharacter": {
+        "id": "kazali",
+        "name": "Kazali",
+        "team": "demon"
+      },
+      "finalAlignment": "evil",
+      "aliveAtEnd": true,
+      "wasExecuted": false,
+      "diedAtNight": false
     }
   ]
 }
