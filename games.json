@@ -300,6 +300,98 @@
           "team": "outsider"
         }
       ]
+    },
+    {
+      "id": "8c88fca8-cf96-476c-afb4-0dc65cb0dd5a",
+      "date": "2026-12-08",
+      "role": "storyteller",
+      "script": {
+        "id": "custom",
+        "name": "Quick maths"
+      },
+      "playerCount": 14,
+      "travellerCount": 0,
+      "winner": "evil",
+      "notes": "",
+      "createdAt": "2026-12-09T06:50:07.244Z",
+      "demons": [
+        {
+          "id": "riot",
+          "name": "Riot",
+          "team": "demon"
+        }
+      ],
+      "minions": [
+        {
+          "id": "xaan",
+          "name": "Xaan",
+          "team": "minion"
+        },
+        {
+          "id": "spy",
+          "name": "Spy",
+          "team": "minion"
+        },
+        {
+          "id": "marionette",
+          "name": "Marionette",
+          "team": "minion"
+        }
+      ],
+      "townsfolk": [
+        {
+          "id": "highpriestess",
+          "name": "High Priestess",
+          "team": "townsfolk"
+        },
+        {
+          "id": "fisherman",
+          "name": "Fisherman",
+          "team": "townsfolk"
+        },
+        {
+          "id": "juggler",
+          "name": "Juggler",
+          "team": "townsfolk"
+        },
+        {
+          "id": "shugenja",
+          "name": "Shugenja",
+          "team": "townsfolk"
+        },
+        {
+          "id": "pixie",
+          "name": "Pixie",
+          "team": "townsfolk"
+        },
+        {
+          "id": "nightwatchman",
+          "name": "Nightwatchman",
+          "team": "townsfolk"
+        },
+        {
+          "id": "seamstress",
+          "name": "Seamstress",
+          "team": "townsfolk"
+        }
+      ],
+      "outsiders": [
+        {
+          "id": "snitch",
+          "name": "Snitch",
+          "team": "outsider"
+        },
+        {
+          "id": "politician",
+          "name": "Politician",
+          "team": "outsider"
+        },
+        {
+          "id": "puzzlemaster",
+          "name": "Puzzlemaster",
+          "team": "outsider"
+        }
+      ]
     }
   ]
 }
